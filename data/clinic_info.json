@@ -1,0 +1,23 @@
+{
+  "clinic_name": "HealthCare Plus Clinic",
+  "location": "123 Wellness Ave, Healthy City",
+  "phone": "+1-555-123-4567",
+  "hours": {
+    "mon-fri": "09:00-17:00",
+    "sat": "09:00-13:00",
+    "sun": "Closed"
+  },
+  "insurance": [
+    "Blue Cross Blue Shield",
+    "Aetna",
+    "Cigna",
+    "UnitedHealthcare",
+    "Medicare"
+  ],
+  "policies": {
+    "cancellation": "Please cancel 24 hours in advance.",
+    "late_arrival": "Arrive 10 minutes early. Late arrival may result in rescheduling.",
+    "covid_protocols": "Masks recommended if symptomatic."
+  },
+  "parking": "Free parking available behind building."
+}

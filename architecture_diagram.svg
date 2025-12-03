@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400">
+  <rect x="20" y="20" width="860" height="360" rx="10" fill="#f9f9f9" stroke="#ddd"/>
+  <text x="40" y="50" font-size="18" font-family="Arial">Architecture (placeholder)</text>
+  <text x="40" y="80" font-size="14" font-family="Arial">User → FastAPI Chat Endpoint → Agent</text>
+  <text x="40" y="100" font-size="14" font-family="Arial">Agent → Tools (availability, booking)</text>
+  <text x="40" y="120" font-size="14" font-family="Arial">Agent → RAG FAQ (embeddings + vector store)</text>
+  <text x="40" y="140" font-size="14" font-family="Arial">Agent → Calendly (mock or real)</text>
+</svg>
